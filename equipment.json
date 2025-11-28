@@ -1,0 +1,236 @@
+[
+    {
+        "name": "Geladeira Frost Free 400L",
+        "brand": "Brastemp",
+        "power_w": 150,
+        "power_kwh": 0.15
+    },
+    {
+        "name": "Geladeira Consul 300L",
+        "brand": "Consul",
+        "power_w": 130,
+        "power_kwh": 0.13
+    },
+    {
+        "name": "Ar-Condicionado Split 9000 BTU",
+        "brand": "LG",
+        "power_w": 1200,
+        "power_kwh": 1.2
+    },
+    {
+        "name": "Ar-Condicionado Split 12000 BTU",
+        "brand": "Samsung",
+        "power_w": 1500,
+        "power_kwh": 1.5
+    },
+    {
+        "name": "Micro-ondas 30L",
+        "brand": "Electrolux",
+        "power_w": 1400,
+        "power_kwh": 1.4
+    },
+    {
+        "name": "Micro-ondas 20L",
+        "brand": "Panasonic",
+        "power_w": 1200,
+        "power_kwh": 1.2
+    },
+    {
+        "name": "Televisor LED 55\"",
+        "brand": "Samsung",
+        "power_w": 120,
+        "power_kwh": 0.12
+    },
+    {
+        "name": "Televisor LED 32\"",
+        "brand": "LG",
+        "power_w": 60,
+        "power_kwh": 0.06
+    },
+    {
+        "name": "Computador Desktop",
+        "brand": "Dell",
+        "power_w": 300,
+        "power_kwh": 0.3
+    },
+    {
+        "name": "Notebook",
+        "brand": "Lenovo",
+        "power_w": 90,
+        "power_kwh": 0.09
+    },
+    {
+        "name": "Roteador Wi-Fi",
+        "brand": "TP-Link",
+        "power_w": 10,
+        "power_kwh": 0.01
+    },
+    {
+        "name": "Ventilador",
+        "brand": "Mondial",
+        "power_w": 80,
+        "power_kwh": 0.08
+    },
+    {
+        "name": "Aspirador de Pó",
+        "brand": "Philips",
+        "power_w": 1600,
+        "power_kwh": 1.6
+    },
+    {
+        "name": "Máquina de Lavar 12kg",
+        "brand": "Electrolux",
+        "power_w": 500,
+        "power_kwh": 0.5
+    },
+    {
+        "name": "Lava e Seca 11kg",
+        "brand": "Samsung",
+        "power_w": 700,
+        "power_kwh": 0.7
+    },
+    {
+        "name": "Ferro de Passar",
+        "brand": "Arno",
+        "power_w": 1200,
+        "power_kwh": 1.2
+    },
+    {
+        "name": "Chuveiro elétrico 5500W",
+        "brand": "Lorenzetti",
+        "power_w": 5500,
+        "power_kwh": 5.5
+    },
+    {
+        "name": "Chuveiro elétrico 7500W",
+        "brand": "Hydra",
+        "power_w": 7500,
+        "power_kwh": 7.5
+    },
+    {
+        "name": "Liquidificador",
+        "brand": "Arno",
+        "power_w": 500,
+        "power_kwh": 0.5
+    },
+    {
+        "name": "Sanduicheira",
+        "brand": "Britânia",
+        "power_w": 800,
+        "power_kwh": 0.8
+    },
+    {
+        "name": "Forno Elétrico 44L",
+        "brand": "Philco",
+        "power_w": 1600,
+        "power_kwh": 1.6
+    },
+    {
+        "name": "Torradeira",
+        "brand": "Cadence",
+        "power_w": 800,
+        "power_kwh": 0.8
+    },
+    {
+        "name": "Secador de Cabelo",
+        "brand": "Taiff",
+        "power_w": 1900,
+        "power_kwh": 1.9
+    },
+    {
+        "name": "Barbeador elétrico",
+        "brand": "Philips",
+        "power_w": 10,
+        "power_kwh": 0.01
+    },
+    {
+        "name": "Carregador de celular",
+        "brand": "Samsung",
+        "power_w": 5,
+        "power_kwh": 0.005
+    },
+    {
+        "name": "Carregador de notebook",
+        "brand": "Dell",
+        "power_w": 65,
+        "power_kwh": 0.065
+    },
+    {
+        "name": "Video Game PS5",
+        "brand": "Sony",
+        "power_w": 200,
+        "power_kwh": 0.2
+    },
+    {
+        "name": "Video Game Xbox Series X",
+        "brand": "Microsoft",
+        "power_w": 180,
+        "power_kwh": 0.18
+    },
+    {
+        "name": "Máquina de Costura",
+        "brand": "Singer",
+        "power_w": 90,
+        "power_kwh": 0.09
+    },
+    {
+        "name": "Purificador de água",
+        "brand": "IBBL",
+        "power_w": 80,
+        "power_kwh": 0.08
+    },
+    {
+        "name": "Desumidificador",
+        "brand": "Gree",
+        "power_w": 300,
+        "power_kwh": 0.3
+    },
+    {
+        "name": "Umidificador",
+        "brand": "Philco",
+        "power_w": 35,
+        "power_kwh": 0.035
+    },
+    {
+        "name": "Lâmpada LED 9W",
+        "brand": "Osram",
+        "power_w": 9,
+        "power_kwh": 0.009
+    },
+    {
+        "name": "Lâmpada LED 14W",
+        "brand": "Philips",
+        "power_w": 14,
+        "power_kwh": 0.014
+    },
+    {
+        "name": "Impressora a Laser",
+        "brand": "HP",
+        "power_w": 500,
+        "power_kwh": 0.5
+    },
+    {
+        "name": "Monitor 24\"",
+        "brand": "AOC",
+        "power_w": 30,
+        "power_kwh": 0.03
+    },
+    {
+        "name": "Monitor 27\"",
+        "brand": "Dell",
+        "power_w": 40,
+        "power_kwh": 0.04
+    },
+    {
+        "name": "Home Theater",
+        "brand": "Sony",
+        "power_w": 250,
+        "power_kwh": 0.25
+    },
+    {
+        "name": "Fogão Elétrico",
+        "brand": "Midea",
+        "power_w": 1500,
+        "power_kwh": 1.5
+    }
+]

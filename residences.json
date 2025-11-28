@@ -1,0 +1,22 @@
+[
+    {
+        "name": "Casa Curitiba",
+        "tariff": 0.9,
+        "note": "nenhum"
+    },
+    {
+        "name": "Casa Praia SC",
+        "tariff": 0.89,
+        "note": "nenhum"
+    },
+    {
+        "name": "Chacara Mato Grosso",
+        "tariff": 0.92,
+        "note": "nenhum"
+    },
+    {
+        "name": "Loja",
+        "tariff": 0.9,
+        "note": "nenhum"
+    }
+]
